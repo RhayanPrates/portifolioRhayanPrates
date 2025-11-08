@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Portfólio Rhayan Prates</title>
+  <link rel="stylesheet" href="pg1.css"/>
+</head>
+<body>
+  <div id="container-principal">
+    <header>
+      <div class="logo">&lt;RH/&gt;</div>
+      <button id="alternar-menu" aria-label="Abrir menu">&#9776;</button> 
+      <nav id="menu-navegacao">
+        <a href="#inicio">INÍCIO</a>
+        <a href="#sobre">SOBRE MIM</a>
+        <a href="#habilidades">HABILIDADES</a>
+        <a href="#projetos">PROJETOS</a>
+        <a href="#experiencia">EXPERIÊNCIA</a>
+      </nav>
+      <button id="alternar-tema" aria-label="Alternar tema"></button>
+    </header>
+
+    <section id="inicio" class="heroi">
+      <p class="cargo">Dev Frontend | Fullstack</p>
+      <h1>Rhayan Prates</h1>
+      <p class="subtitulo">
+        Desenvolvedor fullstack com expertise em criar soluções completas, sempre focado em entregar experiências frontend inovadoras e intuitivas que conectam o usuário ao produto.
+      </p>
+      <a href="#sobre" class="botao-acao">Saiba mais</a>
+      <div class="seta-baixo">&#8595;</div>
+    </section>
+
+    <section id="sobre">
+      <img src="eu.png" alt="Rhayan Prates" class="avatar"/>
+      <div>
+        <h2>Sobre mim</h2>
+        <p>
+          Sou um desenvolvedor front-end altamente motivado e sempre buscando aprender novas tecnologias. Tenho experiência sólida em React, React Native e Next.js ...
+        </p>
+        <a href="https://www.instagram.com/pratessv/" class="botao-download" download>INSTAGRAM</a>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2>HABILIDADES</h2>
+      <div class="lista-habilidades">
+        <span>CSS</span>
+        <span>HTML</span>
+        <span>C#</span>
+        <span>MySQL</span>
+        <span>MANUTENÇÃO DE COMPUTADORES</span>
+        <span>FIGMA</span>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h2>PROJETOS</h2>
+      <div class="lista-projetos">
+        <div>
+          <img src="image.png" alt="Portfólio Rhayan Prates">
+          <p>PORTFÓLIO - DISPONÍVEL NO Github</p>
+        </div>
+        <div>
+          <img src="ww.png" alt="Site Tulen">
+          <p>SITE TULEN - DISPONÍVEL NO Github</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>ESTUDOS & INTERESSES</h2>
+      <div class="lista-estudos">
+        <div class="item-estudo">
+          <span>Técnico em Informática<br/>2014 - 2016<br/><span class="status">Concluído</span></span>
+        </div>
+        <div class="item-estudo">
+          <span>Ciências da Computação<br/>2021 - 2027<br/><span class="status">Cursando</span></span>
+        </div>
+        <div class="item-estudo">
+          <span>Computer Hardware Basics<br/>2015<br/><span class="status">Concluído</span></span>
+        </div>
+        <div class="item-estudo">
+          <span>Estágio na Área de TI<br/>2018<br/><span class="status">Presente</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <h2>Fale Conosco</h2>
+        <form id="formulario-contato" class="formulario-contato">
+          <div class="grupo-formulario">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+          <div class="grupo-formulario">
+            <label for="telefone">Telefone:</label>
+            <input type="text" id="telefone" name="telefone" required>
+          </div>
+          <div class="grupo-formulario">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="grupo-formulario">
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          </div>
+          <button type="submit">Enviar</button>
+        </form>
+        <p class="nota"><b>Nota:</b> Para que o formulário realmente envie os dados, é preciso backend!</p>
+      </div>
+      <div class="contatos">
+        <span>Telefone: (31) 98620-9458</span>
+        <a href="https://mail.google.com/mail/u/0/?ogbl#inbox?compose=GTvVlcSMVxWfJTSgxXzgPBRDzjbQwSQJzTzVDdkkkBgshPfvhllxwpNQPCbnvKZPLfnWnTRFgHRhR" target="_blank">Email: rhayanhelsner@gmail.com</a>
+        <a href="https://github.com/RhayanPrates" target="_blank">Github</a>
+      </div>
+    </section>
+
+    <footer>
+      © Rhayan Helsner Prates Valentino. Todos os direitos reservados. 2025
+    </footer>
+  </div>
+
+  <div id="janela-modal" class="oculto">
+    <div class="conteudo-modal">
+      <button id="fechar-modal">X</button>
+      <p>Desenvolvedor fullstack com expertise em criar soluções completas, sempre focado em entregar experiências frontend inovadoras e intuitivas que conectam o usuário ao produto.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
